@@ -1,0 +1,1653 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GS Garcia Custom Build | Custom Home Construction &amp; Remodeling — Cape Cod &amp; Islands</title>
+  <meta name="description"
+    content="Construction &amp; remodeling across Cape Cod, Martha's Vineyard, and Rhode Island. Kitchens, custom homes, decks, painting &amp; commercial builds. Call (774) 361-4249.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet">
+</head>
+
+<body style="margin: 0; padding: 0;">
+
+  <style>
+    /* ==========================================================================
+       GS GARCIA CUSTOM BUILD — MODERN ARCHITECTURAL REDESIGN
+       Exact Brand Palette: Navy #222F52 · Gold #F4D04D · Copper #DD8635
+       Scoped under .gs-root for clean WordPress / Elementor integration.
+       ========================================================================== */
+    .gs-root {
+      --gs-navy: #222f52;
+      --gs-navy-deep: #151e36;
+      --gs-navy-soft: #2c3c68;
+      --gs-gold: #f4d04d;
+      --gs-copper: #dd8635;
+      --gs-gold-grad: linear-gradient(135deg, #dd8635 0%, #f4d04d 55%, #dd8635 100%);
+      --gs-bg: #ffffff;
+      --gs-surface: #f7f6f2;
+      --gs-ink: #141926;
+      --gs-ink-muted: #4b5568;
+      --gs-border: rgba(34, 47, 82, 0.1);
+      --gs-radius-sm: 8px;
+      --gs-radius-md: 14px;
+      --gs-radius-lg: 20px;
+      --gs-font-head: 'Space Grotesk', system-ui, -apple-system, sans-serif;
+      --gs-font-body: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+      --gs-ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+      --gs-header-h: 74px;
+      font-family: var(--gs-font-body);
+      color: var(--gs-ink);
+      background: var(--gs-bg);
+      line-height: 1.6;
+      width: 100%;
+      overflow-x: hidden;
+      -webkit-font-smoothing: antialiased;
+    }
+
+    .gs-root *,
+    .gs-root *::before,
+    .gs-root *::after {
+      box-sizing: border-box;
+    }
+
+    .gs-root a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .gs-root img {
+      max-width: 100%;
+      display: block;
+    }
+
+    .gs-root h1,
+    .gs-root h2,
+    .gs-root h3,
+    .gs-root h4 {
+      font-family: var(--gs-font-head);
+      font-weight: 700;
+      line-height: 1.12;
+      letter-spacing: -0.025em;
+      margin: 0 0 0.5em;
+    }
+
+    .gs-root h1 {
+      font-size: clamp(2.25rem, 6vw, 4rem);
+      text-wrap: balance;
+    }
+
+    .gs-root h2 {
+      font-size: clamp(1.85rem, 4.2vw, 2.95rem);
+      text-wrap: balance;
+    }
+
+    .gs-root h3 {
+      font-size: 1.25rem;
+    }
+
+    .gs-root p {
+      margin: 0 0 1rem;
+    }
+
+    .gs-container {
+      width: min(1220px, 100% - 36px);
+      margin-inline: auto;
+    }
+
+    .gs-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-family: var(--gs-font-head);
+      font-size: 0.78rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--gs-copper);
+      margin-bottom: 0.85rem;
+    }
+
+    .gs-eyebrow::before {
+      content: "";
+      width: 22px;
+      height: 2px;
+      background: var(--gs-gold-grad);
+      border-radius: 2px;
+    }
+
+    .gs-section--dark .gs-eyebrow,
+    .gs-hero .gs-eyebrow {
+      color: var(--gs-gold);
+    }
+
+    /* ---------------- BUTTONS ---------------- */
+    .gs-btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      min-height: 48px;
+      padding: 0.85rem 1.7rem;
+      border-radius: var(--gs-radius-sm);
+      font-family: var(--gs-font-head);
+      font-weight: 700;
+      font-size: 0.86rem;
+      letter-spacing: 0.06em;
+      text-transform: uppercase;
+      border: 1.5px solid transparent;
+      cursor: pointer;
+      white-space: nowrap;
+      transition: transform 180ms var(--gs-ease-out), box-shadow 180ms var(--gs-ease-out), filter 180ms ease, background 180ms ease, color 180ms ease;
+    }
+
+    .gs-btn:hover {
+      transform: translateY(-2px);
+      box-shadow: 0 12px 24px -8px rgba(21, 30, 54, 0.25);
+    }
+
+    .gs-btn:active {
+      transform: translateY(0) scale(0.98);
+    }
+
+    .gs-btn--gold {
+      background: var(--gs-gold-grad);
+      color: var(--gs-navy-deep) !important;
+    }
+
+    .gs-btn--gold:hover {
+      filter: brightness(1.06);
+    }
+
+    .gs-btn--outline-light {
+      border-color: rgba(255, 255, 255, 0.5);
+      color: #ffffff !important;
+      background: rgba(255, 255, 255, 0.06);
+      backdrop-filter: blur(8px);
+    }
+
+    .gs-btn--outline-light:hover {
+      background: #ffffff;
+      color: var(--gs-navy-deep) !important;
+      border-color: #ffffff;
+    }
+
+    .gs-btn--navy {
+      background: var(--gs-navy);
+      color: #ffffff !important;
+    }
+
+    .gs-btn--navy:hover {
+      background: var(--gs-navy-soft);
+    }
+
+    .gs-btn--sm {
+      min-height: 42px;
+      padding: 0.65rem 1.25rem;
+      font-size: 0.78rem;
+    }
+
+    .gs-btn--block {
+      width: 100%;
+    }
+
+    /* ---------------- HEADER (GLASS + SHRINK ON SCROLL) ---------------- */
+    .gs-header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255, 255, 255, 0.92);
+      backdrop-filter: blur(14px);
+      -webkit-backdrop-filter: blur(14px);
+      border-bottom: 1px solid var(--gs-border);
+      transition: box-shadow 220ms ease, background 220ms ease;
+    }
+
+    .gs-header.is-scrolled {
+      background: rgba(255, 255, 255, 0.98);
+      box-shadow: 0 8px 28px -10px rgba(21, 30, 54, 0.16);
+    }
+
+    .gs-header__inner {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      min-height: var(--gs-header-h);
+      gap: 1.25rem;
+    }
+
+    .gs-logo {
+      display: inline-flex;
+      align-items: center;
+      flex-shrink: 0;
+    }
+
+    .gs-logo img {
+      height: 44px;
+      width: auto;
+    }
+
+    .gs-nav {
+      display: none;
+      align-items: center;
+      gap: 2rem;
+    }
+
+    .gs-nav a {
+      font-family: var(--gs-font-head);
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--gs-navy);
+      position: relative;
+      padding: 4px 0;
+    }
+
+    .gs-nav a::after {
+      content: "";
+      position: absolute;
+      left: 0;
+      bottom: 0;
+      width: 0;
+      height: 2px;
+      background: var(--gs-gold-grad);
+      transition: width 220ms var(--gs-ease-out);
+    }
+
+    .gs-nav a:hover::after {
+      width: 100%;
+    }
+
+    .gs-header__actions {
+      display: flex;
+      align-items: center;
+      gap: 1rem;
+    }
+
+    .gs-header__phone {
+      display: none;
+      align-items: center;
+      gap: 6px;
+      font-family: var(--gs-font-head);
+      font-weight: 700;
+      font-size: 0.92rem;
+      color: var(--gs-navy);
+    }
+
+    .gs-header__phone svg {
+      width: 17px;
+      height: 17px;
+      fill: var(--gs-copper);
+    }
+
+    /* ---------------- HERO (DYNAMIC ENTRANCE + KEN BURNS) ---------------- */
+    .gs-hero {
+      position: relative;
+      isolation: isolate;
+      overflow: hidden;
+      background: var(--gs-navy-deep);
+      color: #ffffff;
+      padding: 4.5rem 0 4rem;
+      min-height: min(86vh, 760px);
+      display: flex;
+      align-items: center;
+    }
+
+    .gs-hero__bg {
+      position: absolute;
+      inset: 0;
+      z-index: -2;
+    }
+
+    .gs-hero__slide {
+      position: absolute;
+      inset: 0;
+      background-size: cover;
+      background-position: center;
+      opacity: 0;
+      will-change: transform, opacity;
+      animation: gsKenBurns 28s linear infinite;
+      animation-delay: calc(var(--i) * 7s - 1s);
+    }
+
+    @keyframes gsKenBurns {
+      0% { opacity: 0; transform: scale(1); }
+      4% { opacity: 1; }
+      25% { opacity: 1; }
+      29% { opacity: 0; transform: scale(1.07) translate(-1%, -0.5%); }
+      100% { opacity: 0; transform: scale(1.07); }
+    }
+
+    .gs-hero__overlay {
+      position: absolute;
+      inset: 0;
+      z-index: -1;
+      background:
+        radial-gradient(60% 60% at 85% 20%, rgba(244, 208, 77, 0.16), transparent 65%),
+        linear-gradient(90deg, rgba(21, 30, 54, 0.94) 0%, rgba(21, 30, 54, 0.82) 52%, rgba(21, 30, 54, 0.42) 100%);
+    }
+
+    .gs-hero__grid {
+      display: grid;
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    .gs-hero__copy {
+      max-width: 40rem;
+    }
+
+    .gs-hero__copy > * {
+      opacity: 0;
+      transform: translateY(18px);
+      animation: gsHeroEnter 700ms var(--gs-ease-out) forwards;
+    }
+
+    .gs-hero__copy > *:nth-child(1) { animation-delay: 80ms; }
+    .gs-hero__copy > *:nth-child(2) { animation-delay: 160ms; }
+    .gs-hero__copy > *:nth-child(3) { animation-delay: 240ms; }
+    .gs-hero__copy > *:nth-child(4) { animation-delay: 320ms; }
+    .gs-hero__copy > *:nth-child(5) { animation-delay: 400ms; }
+
+    @keyframes gsHeroEnter {
+      to {
+        opacity: 1;
+        transform: translateY(0);
+      }
+    }
+
+    .gs-hero h1 span {
+      background: var(--gs-gold-grad);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .gs-hero__lead {
+      font-size: 1.06rem;
+      color: rgba(255, 255, 255, 0.88);
+      max-width: 34rem;
+      margin-bottom: 1.5rem;
+    }
+
+    .gs-hero__points {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.75rem 1.5rem;
+      margin: 0 0 2rem;
+      padding: 0;
+      list-style: none;
+      font-size: 0.92rem;
+      font-weight: 600;
+      color: rgba(255, 255, 255, 0.95);
+    }
+
+    .gs-hero__points li {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .gs-hero__points li::before {
+      content: "";
+      width: 8px;
+      height: 8px;
+      border-radius: 50%;
+      background: var(--gs-gold);
+      box-shadow: 0 0 0 4px rgba(244, 208, 77, 0.22);
+    }
+
+    .gs-hero__actions {
+      display: flex;
+      flex-direction: column;
+      gap: 0.85rem;
+    }
+
+    /* Floating Showcase Card on Desktop Hero */
+    .gs-hero__card {
+      display: none;
+      background: rgba(255, 255, 255, 0.08);
+      backdrop-filter: blur(16px);
+      -webkit-backdrop-filter: blur(16px);
+      border: 1px solid rgba(255, 255, 255, 0.16);
+      border-radius: var(--gs-radius-lg);
+      padding: 1.5rem;
+      color: #ffffff;
+      box-shadow: 0 24px 50px -16px rgba(0, 0, 0, 0.45);
+      opacity: 0;
+      transform: translateY(20px);
+      animation: gsHeroEnter 800ms var(--gs-ease-out) 350ms forwards;
+    }
+
+    .gs-hero__card-img {
+      border-radius: var(--gs-radius-md);
+      overflow: hidden;
+      aspect-ratio: 16 / 10;
+      margin-bottom: 1.15rem;
+    }
+
+    .gs-hero__card-img img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .gs-hero__card-meta {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+    }
+
+    .gs-hero__badge {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 5px 12px;
+      border-radius: 999px;
+      background: rgba(244, 208, 77, 0.16);
+      color: var(--gs-gold);
+      font-family: var(--gs-font-head);
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+
+    /* ---------------- ANIMATED STATS BAR ---------------- */
+    .gs-stats {
+      background: var(--gs-gold-grad);
+      color: var(--gs-navy-deep);
+    }
+
+    .gs-stats__grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gs-stat {
+      padding: 1.5rem 1rem;
+      text-align: center;
+      border-top: 1px solid rgba(34, 47, 82, 0.14);
+      border-left: 1px solid rgba(34, 47, 82, 0.14);
+    }
+
+    .gs-stat:nth-child(odd) {
+      border-left: 0;
+    }
+
+    .gs-stat:nth-child(-n+2) {
+      border-top: 0;
+    }
+
+    .gs-stat__num {
+      font-family: var(--gs-font-head);
+      font-size: clamp(1.85rem, 3.6vw, 2.5rem);
+      font-weight: 700;
+      line-height: 1.05;
+      display: block;
+    }
+
+    .gs-stat__label {
+      font-size: 0.85rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      opacity: 0.86;
+      margin-top: 4px;
+      display: block;
+    }
+
+    /* ---------------- PARTNER MARQUEE ---------------- */
+    .gs-partners {
+      background: var(--gs-surface);
+      border-bottom: 1px solid var(--gs-border);
+      padding: 1.65rem 0;
+      overflow: hidden;
+    }
+
+    .gs-partners__label {
+      text-align: center;
+      font-family: var(--gs-font-head);
+      font-size: 0.74rem;
+      font-weight: 700;
+      letter-spacing: 0.16em;
+      text-transform: uppercase;
+      color: var(--gs-ink-muted);
+      margin-bottom: 1rem;
+    }
+
+    .gs-marquee {
+      display: flex;
+      overflow: hidden;
+      mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
+      -webkit-mask-image: linear-gradient(90deg, transparent, #000 10%, #000 90%, transparent);
+    }
+
+    .gs-marquee__track {
+      display: flex;
+      align-items: center;
+      gap: 3rem;
+      flex-shrink: 0;
+      padding-right: 3rem;
+      animation: gsMarquee 28s linear infinite;
+    }
+
+    .gs-marquee:hover .gs-marquee__track {
+      animation-play-state: paused;
+    }
+
+    .gs-marquee__track img {
+      height: 36px;
+      width: auto;
+      opacity: 0.72;
+      filter: grayscale(100%);
+      transition: opacity 200ms ease, filter 200ms ease, transform 200ms ease;
+    }
+
+    .gs-marquee__track img:hover {
+      opacity: 1;
+      filter: grayscale(0%);
+      transform: scale(1.06);
+    }
+
+    @keyframes gsMarquee {
+      to {
+        transform: translateX(-100%);
+      }
+    }
+
+    /* ---------------- SECTIONS & SCROLL REVEAL ---------------- */
+    .gs-section {
+      padding: 4.5rem 0;
+    }
+
+    .gs-section--alt {
+      background: var(--gs-surface);
+    }
+
+    .gs-section--dark {
+      background: var(--gs-navy-deep);
+      color: #ffffff;
+    }
+
+    .gs-section__head {
+      max-width: 42rem;
+      margin-bottom: 2.75rem;
+    }
+
+    .gs-section__head--center {
+      margin-inline: auto;
+      text-align: center;
+    }
+
+    .gs-section__head--center .gs-eyebrow {
+      justify-content: center;
+    }
+
+    .gs-section__sub {
+      color: var(--gs-ink-muted);
+      font-size: 1.02rem;
+      margin: 0;
+    }
+
+    .gs-section--dark .gs-section__sub {
+      color: rgba(255, 255, 255, 0.76);
+    }
+
+    /* Scroll-driven reveal (CSS native + JS fallback) */
+    .gs-reveal {
+      opacity: 0;
+      transform: translateY(24px);
+      transition: opacity 600ms var(--gs-ease-out), transform 600ms var(--gs-ease-out);
+    }
+
+    .gs-reveal.is-visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @supports ((animation-timeline: view()) and (animation-range: entry)) {
+      @media (prefers-reduced-motion: no-preference) {
+        .gs-reveal {
+          opacity: 1;
+          transform: none;
+          animation: gsScrollReveal linear both;
+          animation-timeline: view();
+          animation-range: entry 0% entry 32%;
+        }
+
+        @keyframes gsScrollReveal {
+          from {
+            opacity: 0;
+            transform: translateY(26px);
+          }
+          to {
+            opacity: 1;
+            transform: translateY(0);
+          }
+        }
+      }
+    }
+
+    /* ---------------- SERVICES BENTO GRID ---------------- */
+    .gs-services {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+    }
+
+    .gs-service-card {
+      position: relative;
+      border-radius: var(--gs-radius-md);
+      overflow: hidden;
+      background: #ffffff;
+      border: 1px solid var(--gs-border);
+      display: flex;
+      flex-direction: column;
+      transition: transform 240ms var(--gs-ease-out), box-shadow 240ms var(--gs-ease-out);
+    }
+
+    .gs-service-card:hover {
+      transform: translateY(-4px);
+      box-shadow: 0 20px 38px -14px rgba(21, 30, 54, 0.16);
+    }
+
+    .gs-service-card__media {
+      aspect-ratio: 16 / 10;
+      overflow: hidden;
+      position: relative;
+    }
+
+    .gs-service-card__media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 420ms var(--gs-ease-out);
+    }
+
+    .gs-service-card:hover .gs-service-card__media img {
+      transform: scale(1.05);
+    }
+
+    .gs-service-card__num {
+      position: absolute;
+      top: 12px;
+      left: 12px;
+      background: rgba(21, 30, 54, 0.85);
+      backdrop-filter: blur(8px);
+      color: var(--gs-gold);
+      font-family: var(--gs-font-head);
+      font-weight: 700;
+      font-size: 0.75rem;
+      letter-spacing: 0.1em;
+      padding: 4px 10px;
+      border-radius: 999px;
+    }
+
+    .gs-service-card__body {
+      padding: 1.5rem;
+      display: flex;
+      flex-direction: column;
+      flex: 1;
+    }
+
+    .gs-service-card__body p {
+      color: var(--gs-ink-muted);
+      font-size: 0.94rem;
+      margin: 0;
+    }
+
+    /* ---------------- INTERACTIVE PROJECTS GALLERY ---------------- */
+    .gs-filters {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.6rem;
+      margin-bottom: 2rem;
+    }
+
+    .gs-filter-btn {
+      padding: 0.55rem 1.15rem;
+      border-radius: 999px;
+      border: 1px solid var(--gs-border);
+      background: #ffffff;
+      color: var(--gs-navy);
+      font-family: var(--gs-font-head);
+      font-weight: 600;
+      font-size: 0.84rem;
+      cursor: pointer;
+      transition: background 180ms ease, color 180ms ease, border-color 180ms ease, transform 180ms ease;
+    }
+
+    .gs-filter-btn:hover {
+      border-color: var(--gs-navy);
+      transform: translateY(-1px);
+    }
+
+    .gs-filter-btn.is-active {
+      background: var(--gs-navy);
+      color: var(--gs-gold);
+      border-color: var(--gs-navy);
+    }
+
+    .gs-projects {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1rem;
+    }
+
+    .gs-project {
+      position: relative;
+      border-radius: var(--gs-radius-md);
+      overflow: hidden;
+      aspect-ratio: 4 / 3;
+      background: var(--gs-navy-deep);
+    }
+
+    .gs-project.is-hidden {
+      display: none;
+    }
+
+    .gs-project img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+      transition: transform 460ms var(--gs-ease-out);
+    }
+
+    .gs-project:hover img {
+      transform: scale(1.06);
+    }
+
+    .gs-project__caption {
+      position: absolute;
+      inset: auto 0 0 0;
+      padding: 2.5rem 1.25rem 1.1rem;
+      background: linear-gradient(to top, rgba(21, 30, 54, 0.92), transparent);
+      color: #ffffff;
+    }
+
+    .gs-project__tag {
+      display: block;
+      font-family: var(--gs-font-head);
+      font-size: 0.72rem;
+      font-weight: 700;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gs-gold);
+      margin-bottom: 2px;
+    }
+
+    .gs-project__title {
+      font-family: var(--gs-font-head);
+      font-weight: 700;
+      font-size: 1.08rem;
+    }
+
+    /* ---------------- ABOUT & PROCESS ---------------- */
+    .gs-split {
+      display: grid;
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    .gs-about-media {
+      border-radius: var(--gs-radius-lg);
+      overflow: hidden;
+      aspect-ratio: 4 / 3;
+      box-shadow: 0 24px 48px -18px rgba(21, 30, 54, 0.2);
+    }
+
+    .gs-about-media img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+
+    .gs-checks {
+      display: grid;
+      gap: 0.85rem;
+      margin: 1.5rem 0 2rem;
+      padding: 0;
+      list-style: none;
+    }
+
+    .gs-checks li {
+      display: flex;
+      align-items: flex-start;
+      gap: 10px;
+      font-size: 0.95rem;
+    }
+
+    .gs-checks svg {
+      width: 20px;
+      height: 20px;
+      fill: var(--gs-copper);
+      flex-shrink: 0;
+      margin-top: 2px;
+    }
+
+    .gs-steps {
+      display: grid;
+      grid-template-columns: 1fr;
+      gap: 1.25rem;
+    }
+
+    .gs-step {
+      padding: 1.75rem;
+      border-radius: var(--gs-radius-md);
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.12);
+      transition: background 200ms ease, transform 200ms var(--gs-ease-out);
+    }
+
+    .gs-step:hover {
+      background: rgba(255, 255, 255, 0.08);
+      transform: translateY(-3px);
+    }
+
+    .gs-step__num {
+      font-family: var(--gs-font-head);
+      font-size: 2.25rem;
+      font-weight: 700;
+      background: var(--gs-gold-grad);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      display: block;
+      margin-bottom: 0.65rem;
+    }
+
+    .gs-step p {
+      color: rgba(255, 255, 255, 0.78);
+      font-size: 0.92rem;
+      margin: 0;
+    }
+
+    /* ---------------- QUOTE / CTA SECTION ---------------- */
+    .gs-quote {
+      background: var(--gs-navy);
+      color: #ffffff;
+      position: relative;
+      overflow: hidden;
+    }
+
+    .gs-quote__grid {
+      display: grid;
+      gap: 2.5rem;
+      align-items: center;
+    }
+
+    .gs-form-card {
+      background: #ffffff;
+      color: var(--gs-ink);
+      border-radius: var(--gs-radius-lg);
+      padding: 2rem;
+      border-top: 4px solid var(--gs-copper);
+      box-shadow: 0 28px 60px -20px rgba(0, 0, 0, 0.45);
+    }
+
+    .gs-form {
+      display: grid;
+      gap: 0.85rem;
+      margin-top: 1.25rem;
+    }
+
+    .gs-form-row {
+      display: grid;
+      gap: 0.85rem;
+    }
+
+    .gs-form input,
+    .gs-form select,
+    .gs-form textarea {
+      width: 100%;
+      padding: 0.82rem 0.95rem;
+      font: inherit;
+      font-size: 0.95rem;
+      border: 1px solid rgba(34, 47, 82, 0.18);
+      border-radius: var(--gs-radius-sm);
+      background: #f9fafb;
+      color: var(--gs-ink);
+    }
+
+    .gs-form input:focus,
+    .gs-form select:focus,
+    .gs-form textarea:focus {
+      outline: 2px solid var(--gs-copper);
+      border-color: transparent;
+      background: #ffffff;
+    }
+
+    .gs-form textarea {
+      min-height: 96px;
+      resize: vertical;
+    }
+
+    .gs-form__status {
+      padding: 0.85rem 1rem;
+      border-radius: var(--gs-radius-sm);
+      background: rgba(244, 208, 77, 0.2);
+      border: 1px solid var(--gs-copper);
+      color: var(--gs-navy-deep);
+      font-size: 0.9rem;
+    }
+
+    /* ---------------- FOOTER ---------------- */
+    .gs-footer {
+      background: var(--gs-navy-deep);
+      color: rgba(255, 255, 255, 0.8);
+      padding: 3.5rem 0 5.5rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.08);
+    }
+
+    .gs-footer__grid {
+      display: grid;
+      gap: 2rem;
+    }
+
+    .gs-footer__logo img {
+      height: 44px;
+      width: auto;
+      background: #ffffff;
+      padding: 6px 12px;
+      border-radius: var(--gs-radius-sm);
+      margin-bottom: 1rem;
+    }
+
+    .gs-footer h4 {
+      color: var(--gs-gold);
+      font-size: 0.82rem;
+      letter-spacing: 0.14em;
+      text-transform: uppercase;
+      margin-bottom: 0.85rem;
+    }
+
+    .gs-footer__links {
+      display: grid;
+      gap: 0.5rem;
+      font-size: 0.92rem;
+    }
+
+    .gs-footer__links a:hover {
+      color: var(--gs-gold);
+    }
+
+    .gs-footer__bottom {
+      margin-top: 2.5rem;
+      padding-top: 1.5rem;
+      border-top: 1px solid rgba(255, 255, 255, 0.1);
+      display: flex;
+      flex-direction: column;
+      gap: 0.5rem;
+      font-size: 0.82rem;
+      color: rgba(255, 255, 255, 0.58);
+    }
+
+    /* ---------------- MOBILE STICKY BAR ---------------- */
+    .gs-mobile-bar {
+      position: fixed;
+      inset: auto 0 0 0;
+      z-index: 95;
+      background: rgba(255, 255, 255, 0.96);
+      backdrop-filter: blur(12px);
+      border-top: 1px solid var(--gs-border);
+      padding: 0.65rem 14px;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.6rem;
+    }
+
+    /* ---------------- BREAKPOINTS ---------------- */
+    @media (min-width: 640px) {
+      .gs-hero__actions {
+        flex-direction: row;
+      }
+
+      .gs-stats__grid {
+        grid-template-columns: repeat(4, 1fr);
+      }
+
+      .gs-stat {
+        border-top: 0 !important;
+        border-left: 1px solid rgba(34, 47, 82, 0.16) !important;
+      }
+
+      .gs-stat:first-child {
+        border-left: 0 !important;
+      }
+
+      .gs-services,
+      .gs-projects,
+      .gs-steps {
+        grid-template-columns: repeat(2, 1fr);
+      }
+
+      .gs-form-row {
+        grid-template-columns: 1fr 1fr;
+      }
+
+      .gs-footer__grid {
+        grid-template-columns: 1.4fr 1fr 1fr;
+      }
+
+      .gs-footer__bottom {
+        flex-direction: row;
+        justify-content: space-between;
+      }
+
+      .gs-mobile-bar {
+        display: none;
+      }
+
+      .gs-footer {
+        padding-bottom: 3rem;
+      }
+    }
+
+    @media (min-width: 1024px) {
+      .gs-nav,
+      .gs-header__phone {
+        display: flex;
+      }
+
+      .gs-hero__grid {
+        grid-template-columns: 1.15fr 0.85fr;
+      }
+
+      .gs-hero__card {
+        display: block;
+      }
+
+      .gs-services {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .gs-projects {
+        grid-template-columns: repeat(3, 1fr);
+      }
+
+      .gs-split {
+        grid-template-columns: 1fr 1fr;
+        gap: 4rem;
+      }
+
+      .gs-steps {
+        grid-template-columns: repeat(4, 1fr);
+      }
+
+      .gs-quote__grid {
+        grid-template-columns: 1fr 1fr;
+        gap: 4rem;
+      }
+    }
+
+    @media (prefers-reduced-motion: reduce) {
+      .gs-hero__slide,
+      .gs-marquee__track,
+      .gs-hero__copy > *,
+      .gs-hero__card {
+        animation: none !important;
+        opacity: 1 !important;
+        transform: none !important;
+      }
+
+      .gs-hero__slide:first-child {
+        opacity: 1 !important;
+      }
+
+      .gs-reveal {
+        opacity: 1 !important;
+        transform: none !important;
+        transition: none !important;
+      }
+    }
+  </style>
+
+  <div class="gs-root">
+
+    <!-- ==================== HEADER ==================== -->
+    <header class="gs-header" id="gsHeader">
+      <div class="gs-container gs-header__inner">
+        <a href="#top" class="gs-logo" aria-label="GS Garcia Custom Build">
+          <img src="https://gscustombuild.com/wp-content/uploads/2024/02/logo-site-1.png" alt="GS Garcia Custom Build">
+        </a>
+
+        <nav class="gs-nav" aria-label="Primary Navigation">
+          <a href="#services">Services</a>
+          <a href="#projects">Projects</a>
+          <a href="#about">About Us</a>
+          <a href="#process">Process</a>
+        </nav>
+
+        <div class="gs-header__actions">
+          <a href="tel:+17743614249" class="gs-header__phone">
+            <svg viewBox="0 0 24 24">
+              <path
+                d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z" />
+            </svg>
+            (774) 361-4249
+          </a>
+          <a href="#quote" class="gs-btn gs-btn--gold gs-btn--sm">Get a Free Quote</a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top">
+
+      <!-- ==================== HERO ==================== -->
+      <section class="gs-hero">
+        <div class="gs-hero__bg" aria-hidden="true">
+          <div class="gs-hero__slide"
+            style="background-image:url('https://gscustombuild.com/wp-content/uploads/2024/04/GS-Garcia-Custom-Build-Background-2-Section-1-Home.jpg'); --i:0;">
+          </div>
+          <div class="gs-hero__slide"
+            style="background-image:url('https://gscustombuild.com/wp-content/uploads/2024/05/GS-Garcia-Custom-Build-Image-of-the-House-Construction-Service-in-Section-3-on-the-Home-1.jpg'); --i:1;">
+          </div>
+          <div class="gs-hero__slide"
+            style="background-image:url('https://gscustombuild.com/wp-content/uploads/2024/05/GS-Garcia-Custom-Build-Image-of-the-Kitchen-Service-in-Section-3-on-the-Home.jpg'); --i:2;">
+          </div>
+          <div class="gs-hero__slide"
+            style="background-image:url('https://gscustombuild.com/wp-content/uploads/2024/05/GS-Garcia-Custom-Build-Image-of-the-Decks-Service-in-Section-3-on-the-Home.jpg'); --i:3;">
+          </div>
+        </div>
+        <div class="gs-hero__overlay"></div>
+
+        <div class="gs-container gs-hero__grid">
+          <div class="gs-hero__copy">
+            <div class="gs-eyebrow">Cape Cod · Martha's Vineyard · Rhode Island</div>
+            <h1>Crafting Tailored <span>Custom Builds</span> &amp; Remodels.</h1>
+            <p class="gs-hero__lead">
+              Elevate your residential or commercial space with precision craftsmanship, custom kitchens,
+              full-home remodeling, and coastal construction built to endure.
+            </p>
+            <ul class="gs-hero__points">
+              <li>587+ Finished Projects</li>
+              <li>Residential &amp; Commercial</li>
+              <li>Free On-Site Estimates</li>
+            </ul>
+            <div class="gs-hero__actions">
+              <a href="#quote" class="gs-btn gs-btn--gold">Get Your Free Estimate</a>
+              <a href="tel:+17743614249" class="gs-btn gs-btn--outline-light">Call (774) 361-4249</a>
+            </div>
+          </div>
+
+          <aside class="gs-hero__card" aria-label="Featured Cape Cod Project">
+            <div class="gs-hero__card-img">
+              <img
+                src="https://gscustombuild.com/wp-content/uploads/2024/05/GS-Garcia-Custom-Build-Image-of-the-Kitchen-Service-in-Section-3-on-the-Home.jpg"
+                alt="Custom kitchen remodeling by GS Garcia Custom Build">
+            </div>
+            <div class="gs-hero__card-meta">
+              <div>
+                <span class="gs-hero__badge">Featured Build</span>
+                <h3 style="margin: 0.45rem 0 0; color: #ffffff; font-size: 1.05rem;">Custom Kitchens &amp; Coastal Homes</h3>
+              </div>
+              <a href="#projects" class="gs-btn gs-btn--gold gs-btn--sm">View Work</a>
+            </div>
+          </aside>
+        </div>
+      </section>
+
+      <!-- ==================== STATS BAR ==================== -->
+      <section class="gs-stats">
+        <div class="gs-container gs-stats__grid">
+          <div class="gs-stat">
+            <span class="gs-stat__num" data-count="587">587+</span>
+            <span class="gs-stat__label">Finished Projects</span>
+          </div>
+          <div class="gs-stat">
+            <span class="gs-stat__num" data-count="25">25+</span>
+            <span class="gs-stat__label">Skilled Laborers</span>
+          </div>
+          <div class="gs-stat">
+            <span class="gs-stat__num" data-count="531">531+</span>
+            <span class="gs-stat__label">Happy Customers</span>
+          </div>
+          <div class="gs-stat">
+            <span class="gs-stat__num" data-count="8">8+</span>
+            <span class="gs-stat__label">Years Experience</span>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== PARTNER LOGOS MARQUEE ==================== -->
+      <section class="gs-partners" aria-label="Trusted Partners &amp; Suppliers">
+        <div class="gs-partners__label">Trusted Materials &amp; Industry Partners</div>
+        <div class="gs-marquee">
+          <div class="gs-marquee__track">
+            <img src="https://gscustombuild.com/wp-content/uploads/2024/05/GS-Garcia-Custom-Build-Partner-Logo-1.png" alt="Partner 1" loading="lazy">
+            <img src="https://gscustombuild.com/wp-content/uploads/2024/05/GS-Garcia-Custom-Build-Partner-Logo-2.png" alt="Partner 2" loading="lazy">
+            <img src="https://gscustombuild.com/wp-content/uploads/2024/05/GS-Garcia-Custom-Build-Partner-Logo-3.png" alt="Partner 3" loading="lazy">
+            <img src="https://gscustombuild.com/wp-content/uploads/2024/05/GS-Garcia-Custom-Build-Partner-Logo-4.png" alt="Partner 4" loading="lazy">
+            <img src="https://gscustombuild.com/wp-content/uploads/2024/05/GS-Garcia-Custom-Build-Partner-Logo-5.png" alt="Partner 5" loading="lazy">
+            <img src="https://gscustombuild.com/wp-content/uploads/2024/05/GS-Garcia-Custom-Build-Partner-Logo-6.png" alt="Partner 6" loading="lazy">
+            <img src="https://gscustombuild.com/wp-content/uploads/2024/05/GS-Garcia-Custom-Build-Partner-Logo-7.png" alt="Partner 7" loading="lazy">
+            <img src="https://gscustombuild.com/wp-content/uploads/2024/05/GS-Garcia-Custom-Build-Partner-Logo-8.png" alt="Partner 8" loading="lazy">
+            <img src="https://gscustombuild.com/wp-content/uploads/2024/05/GS-Garcia-Custom-Build-Partner-Logo-9.png" alt="Partner 9" loading="lazy">
+            <img src="https://gscustombuild.com/wp-content/uploads/2024/05/GS-Garcia-Custom-Build-Partner-Logo-10.png" alt="Partner 10" loading="lazy">
+            <img src="https://gscustombuild.com/wp-content/uploads/2024/05/GS-Garcia-Custom-Build-Partner-Logo-11.png" alt="Partner 11" loading="lazy">
+            <img src="https://gscustombuild.com/wp-content/uploads/2024/05/GS-Garcia-Custom-Build-Partner-Logo-12.png" alt="Partner 12" loading="lazy">
+          </div>
+          <div class="gs-marquee__track" aria-hidden="true">
+            <img src="https://gscustombuild.com/wp-content/uploads/2024/05/GS-Garcia-Custom-Build-Partner-Logo-1.png" alt="" loading="lazy">
+            <img src="https://gscustombuild.com/wp-content/uploads/2024/05/GS-Garcia-Custom-Build-Partner-Logo-2.png" alt="" loading="lazy">
+            <img src="https://gscustombuild.com/wp-content/uploads/2024/05/GS-Garcia-Custom-Build-Partner-Logo-3.png" alt="" loading="lazy">
+            <img src="https://gscustombuild.com/wp-content/uploads/2024/05/GS-Garcia-Custom-Build-Partner-Logo-4.png" alt="" loading="lazy">
+            <img src="https://gscustombuild.com/wp-content/uploads/2024/05/GS-Garcia-Custom-Build-Partner-Logo-5.png" alt="" loading="lazy">
+            <img src="https://gscustombuild.com/wp-content/uploads/2024/05/GS-Garcia-Custom-Build-Partner-Logo-6.png" alt="" loading="lazy">
+            <img src="https://gscustombuild.com/wp-content/uploads/2024/05/GS-Garcia-Custom-Build-Partner-Logo-7.png" alt="" loading="lazy">
+            <img src="https://gscustombuild.com/wp-content/uploads/2024/05/GS-Garcia-Custom-Build-Partner-Logo-8.png" alt="" loading="lazy">
+            <img src="https://gscustombuild.com/wp-content/uploads/2024/05/GS-Garcia-Custom-Build-Partner-Logo-9.png" alt="" loading="lazy">
+            <img src="https://gscustombuild.com/wp-content/uploads/2024/05/GS-Garcia-Custom-Build-Partner-Logo-10.png" alt="" loading="lazy">
+            <img src="https://gscustombuild.com/wp-content/uploads/2024/05/GS-Garcia-Custom-Build-Partner-Logo-11.png" alt="" loading="lazy">
+            <img src="https://gscustombuild.com/wp-content/uploads/2024/05/GS-Garcia-Custom-Build-Partner-Logo-12.png" alt="" loading="lazy">
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== SERVICES ==================== -->
+      <section class="gs-section" id="services">
+        <div class="gs-container">
+          <div class="gs-section__head gs-reveal">
+            <div class="gs-eyebrow">Our Services</div>
+            <h2>Explore Our Diverse Construction Specialties</h2>
+            <p class="gs-section__sub">
+              From custom kitchen transformations to ground-up coastal homes and commercial spaces.
+            </p>
+          </div>
+
+          <div class="gs-services">
+            <article class="gs-service-card gs-reveal">
+              <div class="gs-service-card__media">
+                <img src="https://gscustombuild.com/wp-content/uploads/2024/05/GS-Garcia-Custom-Build-Image-of-the-Kitchen-Service-in-Section-3-on-the-Home.jpg" alt="Custom Kitchen Remodeling" loading="lazy">
+                <span class="gs-service-card__num">01</span>
+              </div>
+              <div class="gs-service-card__body">
+                <h3>Kitchen Remodeling</h3>
+                <p>Transform your kitchen into a functional, elegant space custom-designed around how you cook and gather.</p>
+              </div>
+            </article>
+
+            <article class="gs-service-card gs-reveal">
+              <div class="gs-service-card__media">
+                <img src="https://gscustombuild.com/wp-content/uploads/2024/05/GS-Garcia-Custom-Build-Image-of-the-Remodeling-Service-in-Section-3-on-the-Home.jpg" alt="Interior &amp; Full Home Remodeling" loading="lazy">
+                <span class="gs-service-card__num">02</span>
+              </div>
+              <div class="gs-service-card__body">
+                <h3>Home Remodeling</h3>
+                <p>Revamp and modernize your entire home with structural precision, tailored finishes, and seamless execution.</p>
+              </div>
+            </article>
+
+            <article class="gs-service-card gs-reveal">
+              <div class="gs-service-card__media">
+                <img src="https://gscustombuild.com/wp-content/uploads/2024/05/GS-Garcia-Custom-Build-Image-of-the-House-Construction-Service-in-Section-3-on-the-Home-1.jpg" alt="Custom House Construction" loading="lazy">
+                <span class="gs-service-card__num">03</span>
+              </div>
+              <div class="gs-service-card__body">
+                <h3>House Construction</h3>
+                <p>Build the custom coastal home of your dreams with proven engineering, durable materials, and clean job sites.</p>
+              </div>
+            </article>
+
+            <article class="gs-service-card gs-reveal">
+              <div class="gs-service-card__media">
+                <img src="https://gscustombuild.com/wp-content/uploads/2024/05/GS-Garcia-Custom-Build-Image-of-the-Decks-Service-in-Section-3-on-the-Home.jpg" alt="Custom Decks &amp; Outdoor Living" loading="lazy">
+                <span class="gs-service-card__num">04</span>
+              </div>
+              <div class="gs-service-card__body">
+                <h3>Custom Decks</h3>
+                <p>Weather-resistant decks and outdoor living spaces engineered for New England coastal seasons.</p>
+              </div>
+            </article>
+
+            <article class="gs-service-card gs-reveal">
+              <div class="gs-service-card__media">
+                <img src="https://gscustombuild.com/wp-content/uploads/2024/04/GS-Garcia-Custom-Build-Image-Service-Painting-Services.jpg" alt="Interior &amp; Exterior Painting" loading="lazy">
+                <span class="gs-service-card__num">05</span>
+              </div>
+              <div class="gs-service-card__body">
+                <h3>Painting Services</h3>
+                <p>Sharp architectural lines, thorough surface prep, and coastal-grade coatings for interiors and exteriors.</p>
+              </div>
+            </article>
+
+            <article class="gs-service-card gs-reveal">
+              <div class="gs-service-card__media">
+                <img src="https://gscustombuild.com/wp-content/uploads/2024/04/GS-Garcia-Custom-Build-Image-Section-3-Commercial-Services.jpg" alt="Commercial Construction Services" loading="lazy">
+                <span class="gs-service-card__num">06</span>
+              </div>
+              <div class="gs-service-card__body">
+                <h3>Commercial &amp; Residential</h3>
+                <p>Reliable build-outs, renovations, and property upgrades delivered on schedule for businesses and homeowners.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== PROJECTS GALLERY (INTERACTIVE FILTER) ==================== -->
+      <section class="gs-section gs-section--alt" id="projects">
+        <div class="gs-container">
+          <div class="gs-section__head gs-reveal">
+            <div class="gs-eyebrow">Our Projects</div>
+            <h2>Seeing Our Work Come to Life</h2>
+            <p class="gs-section__sub">
+              Explore completed builds across Cape Cod, Martha's Vineyard, and Rhode Island.
+            </p>
+          </div>
+
+          <div class="gs-filters gs-reveal" role="tablist" aria-label="Filter projects by region">
+            <button class="gs-filter-btn is-active" type="button" data-filter="all">All Projects</button>
+            <button class="gs-filter-btn" type="button" data-filter="cape">Cape Cod &amp; Islands</button>
+            <button class="gs-filter-btn" type="button" data-filter="commercial">Commercial &amp; RI</button>
+          </div>
+
+          <div class="gs-projects">
+            <figure class="gs-project gs-reveal" data-cat="cape">
+              <img src="https://gscustombuild.com/wp-content/uploads/2024/03/GS-Garcia-Custom-Build-Image-Section-2-Chatham.jpg" alt="Chatham Custom Build" loading="lazy">
+              <figcaption class="gs-project__caption">
+                <span class="gs-project__tag">Cape Cod, MA</span>
+                <span class="gs-project__title">Chatham</span>
+              </figcaption>
+            </figure>
+
+            <figure class="gs-project gs-reveal" data-cat="cape">
+              <img src="https://gscustombuild.com/wp-content/uploads/2024/03/GS-Garcia-Custom-Build-Image-Section-2-Falmouth.jpg" alt="Falmouth Custom Build" loading="lazy">
+              <figcaption class="gs-project__caption">
+                <span class="gs-project__tag">Cape Cod, MA</span>
+                <span class="gs-project__title">Falmouth</span>
+              </figcaption>
+            </figure>
+
+            <figure class="gs-project gs-reveal" data-cat="cape">
+              <img src="https://gscustombuild.com/wp-content/uploads/2024/02/IMG_4093-scaled.jpg" alt="Martha's Vineyard Custom Build" loading="lazy">
+              <figcaption class="gs-project__caption">
+                <span class="gs-project__tag">Islands, MA</span>
+                <span class="gs-project__title">Martha's Vineyard</span>
+              </figcaption>
+            </figure>
+
+            <figure class="gs-project gs-reveal" data-cat="cape">
+              <img src="https://gscustombuild.com/wp-content/uploads/2024/03/GS-Garcia-Custom-Build-Image-Section-2-Osterville.jpg" alt="Osterville Custom Build" loading="lazy">
+              <figcaption class="gs-project__caption">
+                <span class="gs-project__tag">Cape Cod, MA</span>
+                <span class="gs-project__title">Osterville</span>
+              </figcaption>
+            </figure>
+
+            <figure class="gs-project gs-reveal" data-cat="cape">
+              <img src="https://gscustombuild.com/wp-content/uploads/2024/03/GS-Garcia-Custom-Build-Image-Service-Filter-Truro.jpg" alt="Truro Custom Build" loading="lazy">
+              <figcaption class="gs-project__caption">
+                <span class="gs-project__tag">Outer Cape, MA</span>
+                <span class="gs-project__title">Truro</span>
+              </figcaption>
+            </figure>
+
+            <figure class="gs-project gs-reveal" data-cat="commercial">
+              <img src="https://gscustombuild.com/wp-content/uploads/2024/03/GS-Garcia-Custom-Build-Image-Section-2-Commercial.jpg" alt="Commercial Build" loading="lazy">
+              <figcaption class="gs-project__caption">
+                <span class="gs-project__tag">Commercial</span>
+                <span class="gs-project__title">Commercial Build-Out</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== ABOUT US ==================== -->
+      <section class="gs-section" id="about">
+        <div class="gs-container gs-split">
+          <div class="gs-about-media gs-reveal">
+            <img src="https://gscustombuild.com/wp-content/uploads/2024/02/GS-Garcia-Custom-Build-Image-Section-Nine-Home.jpg" alt="GS Garcia Custom Build Team" loading="lazy">
+          </div>
+          <div class="gs-reveal">
+            <div class="gs-eyebrow">A Little About Us</div>
+            <h2>Accelerating Projects Without Compromising on Excellence.</h2>
+            <p class="gs-section__sub">
+              With decades of combined field experience and 25+ skilled tradespeople, GS Garcia Custom Build delivers
+              tailored residential and commercial spaces across Cape Cod, the Islands, and Rhode Island.
+            </p>
+            <ul class="gs-checks">
+              <li>
+                <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                <span><strong>Transparent Proposals:</strong> Clear scope, pricing, and realistic timelines upfront.</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                <span><strong>Coastal Durability:</strong> Premium materials engineered for salt air and harsh winters.</span>
+              </li>
+              <li>
+                <svg viewBox="0 0 24 24"><path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/></svg>
+                <span><strong>Full-Spectrum Team:</strong> One dedicated crew from framing and kitchens to final paint.</span>
+              </li>
+            </ul>
+            <a href="#quote" class="gs-btn gs-btn--navy">Request Your Free Estimate</a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== PROCESS ==================== -->
+      <section class="gs-section gs-section--dark" id="process">
+        <div class="gs-container">
+          <div class="gs-section__head gs-section__head--center gs-reveal">
+            <div class="gs-eyebrow">How We Work</div>
+            <h2>Four Steps From Vision to Reality</h2>
+          </div>
+
+          <div class="gs-steps">
+            <article class="gs-step gs-reveal">
+              <span class="gs-step__num">01</span>
+              <h3>On-Site Consultation</h3>
+              <p>We walk your property, review architectural goals, and discuss materials and budget.</p>
+            </article>
+            <article class="gs-step gs-reveal">
+              <span class="gs-step__num">02</span>
+              <h3>Tailored Proposal</h3>
+              <p>You receive a clear, itemized estimate with realistic milestones and zero hidden surprises.</p>
+            </article>
+            <article class="gs-step gs-reveal">
+              <span class="gs-step__num">03</span>
+              <h3>Precision Execution</h3>
+              <p>Our skilled crew builds cleanly and efficiently with continuous progress updates.</p>
+            </article>
+            <article class="gs-step gs-reveal">
+              <span class="gs-step__num">04</span>
+              <h3>Final Walkthrough</h3>
+              <p>We inspect every detail together to guarantee complete satisfaction before handoff.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ==================== QUOTE / FORM ==================== -->
+      <section class="gs-section gs-quote" id="quote">
+        <div class="gs-container gs-quote__grid">
+          <div class="gs-reveal">
+            <div class="gs-eyebrow">Start Your Project</div>
+            <h2>Get Your Free Estimate Today.</h2>
+            <p style="color: rgba(255,255,255,0.82); max-width: 32rem; margin-bottom: 1.75rem;">
+              Tell us about your upcoming kitchen remodel, home construction, deck, or commercial build.
+              Our team responds promptly to schedule your consultation.
+            </p>
+            <a href="tel:+17743614249" class="gs-btn gs-btn--gold">Call (774) 361-4249</a>
+          </div>
+
+          <div class="gs-form-card gs-reveal">
+            <h3 style="margin: 0 0 0.25rem; color: var(--gs-navy);">Request a Free Estimate</h3>
+            <p style="margin: 0; font-size: 0.9rem; color: var(--gs-ink-muted);">
+              Serving Cape Cod, Martha's Vineyard &amp; Rhode Island.
+            </p>
+            <form class="gs-form" id="gsQuoteForm">
+              <div class="gs-form-row">
+                <input type="text" name="first" placeholder="First Name*" required>
+                <input type="text" name="last" placeholder="Last Name">
+              </div>
+              <div class="gs-form-row">
+                <input type="tel" name="phone" placeholder="Phone Number*" required>
+                <input type="email" name="email" placeholder="Email Address*" required>
+              </div>
+              <select name="service">
+                <option value="Kitchen Remodeling">Kitchen Remodeling</option>
+                <option value="Home Remodeling">Home Remodeling</option>
+                <option value="House Construction">House Construction</option>
+                <option value="Custom Decks">Custom Decks</option>
+                <option value="Painting Services">Painting Services</option>
+                <option value="Commercial Services">Commercial Services</option>
+              </select>
+              <textarea name="details" placeholder="Tell us about your project, location, and timeline..."></textarea>
+              <button type="submit" class="gs-btn gs-btn--gold gs-btn--block">Submit Estimate Request</button>
+              <div class="gs-form__status" id="gsFormStatus" hidden></div>
+            </form>
+          </div>
+        </div>
+      </section>
+
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="gs-footer">
+      <div class="gs-container">
+        <div class="gs-footer__grid">
+          <div>
+            <div class="gs-footer__logo">
+              <img src="https://gscustombuild.com/wp-content/uploads/2024/02/logo-site-1.png" alt="GS Garcia Custom Build">
+            </div>
+            <p style="max-width: 24rem; font-size: 0.9rem; color: rgba(255,255,255,0.68);">
+              Residential and commercial construction, custom remodeling, kitchens, decks, and painting across Cape Cod &amp; the Islands.
+            </p>
+          </div>
+
+          <div>
+            <h4>Services</h4>
+            <div class="gs-footer__links">
+              <a href="#services">Kitchen Remodeling</a>
+              <a href="#services">Home Remodeling</a>
+              <a href="#services">House Construction</a>
+              <a href="#services">Decks &amp; Painting</a>
+            </div>
+          </div>
+
+          <div>
+            <h4>Contact &amp; Areas</h4>
+            <div class="gs-footer__links">
+              <a href="tel:+17743614249">(774) 361-4249</a>
+              <span>Chatham · Falmouth · Osterville</span>
+              <span>Martha's Vineyard · Truro · Rhode Island</span>
+              <div style="display: flex; gap: 1rem; margin-top: 0.5rem;">
+                <a href="https://www.instagram.com/gscustombuild/" target="_blank" rel="noopener">Instagram</a>
+                <a href="https://www.facebook.com/profile.php?id=61551522518233" target="_blank" rel="noopener">Facebook</a>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="gs-footer__bottom">
+          <div>&copy; 2026 GS Garcia Custom Build. All rights reserved.</div>
+          <div>Cape Cod &amp; Islands · Residential &amp; Commercial Construction</div>
+        </div>
+      </div>
+    </footer>
+
+    <!-- ==================== MOBILE FLOATING BAR ==================== -->
+    <div class="gs-mobile-bar" aria-label="Quick Contact">
+      <a href="tel:+17743614249" class="gs-btn gs-btn--navy gs-btn--sm">Call (774) 361-4249</a>
+      <a href="#quote" class="gs-btn gs-btn--gold gs-btn--sm">Free Estimate</a>
+    </div>
+
+  </div>
+
+  <script>
+    (function () {
+      // 1. Sticky Header Scroll State
+      var header = document.getElementById("gsHeader");
+      if (header) {
+        var onScroll = function () {
+          header.classList.toggle("is-scrolled", window.scrollY > 24);
+        };
+        window.addEventListener("scroll", onScroll, { passive: true });
+        onScroll();
+      }
+
+      // 2. Interactive Project Filters
+      var filterBtns = document.querySelectorAll(".gs-filter-btn");
+      var projects = document.querySelectorAll(".gs-project");
+      filterBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          var target = btn.getAttribute("data-filter");
+          filterBtns.forEach(function (b) { b.classList.remove("is-active"); });
+          btn.classList.add("is-active");
+          projects.forEach(function (card) {
+            var show = target === "all" || card.getAttribute("data-cat") === target;
+            card.classList.toggle("is-hidden", !show);
+          });
+        });
+      });
+
+      // 3. Fallback Scroll Reveal for browsers without CSS view() support
+      if (!CSS.supports("(animation-timeline: view()) and (animation-range: entry)")) {
+        var reveals = document.querySelectorAll(".gs-reveal");
+        if ("IntersectionObserver" in window) {
+          var io = new IntersectionObserver(function (entries) {
+            entries.forEach(function (entry) {
+              if (entry.isIntersecting) {
+                entry.target.classList.add("is-visible");
+                io.unobserve(entry.target);
+              }
+            });
+          }, { threshold: 0.12 });
+          reveals.forEach(function (el) { io.observe(el); });
+        } else {
+          reveals.forEach(function (el) { el.classList.add("is-visible"); });
+        }
+      }
+
+      // 4. Animated KPI Counters
+      var counters = document.querySelectorAll(".gs-stat__num[data-count]");
+      var reduceMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+      if (counters.length && !reduceMotion && "IntersectionObserver" in window) {
+        var cio = new IntersectionObserver(function (entries) {
+          entries.forEach(function (entry) {
+            if (!entry.isIntersecting) return;
+            var el = entry.target;
+            var end = parseInt(el.getAttribute("data-count"), 10);
+            var start = 0;
+            var duration = 1100;
+            var t0 = performance.now();
+            var tick = function (now) {
+              var p = Math.min(1, (now - t0) / duration);
+              var eased = 1 - Math.pow(1 - p, 3);
+              el.textContent = Math.round(start + (end - start) * eased) + "+";
+              if (p < 1) requestAnimationFrame(tick);
+            };
+            requestAnimationFrame(tick);
+            cio.unobserve(el);
+          });
+        }, { threshold: 0.4 });
+        counters.forEach(function (c) { cio.observe(c); });
+      }
+
+      // 5. Lead Form Handler
+      var form = document.getElementById("gsQuoteForm");
+      var status = document.getElementById("gsFormStatus");
+      if (form && status) {
+        form.addEventListener("submit", function (e) {
+          e.preventDefault();
+          var data = new FormData(form);
+          var name = (data.get("first") || "").toString().trim();
+          status.innerHTML = "<strong>Thank you" + (name ? ", " + name : "") + "!</strong> Your estimate request for <strong>" + (data.get("service") || "your project") + "</strong> is ready. Please call <a href=\"tel:+17743614249\" style=\"text-decoration:underline;font-weight:700;\">(774) 361-4249</a> for immediate scheduling.";
+          status.hidden = false;
+          form.reset();
+        });
+      }
+    })();
+  </script>
+
+</body>
+
+</html>
