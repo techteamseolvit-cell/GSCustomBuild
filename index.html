@@ -258,7 +258,8 @@
       transition: width 220ms var(--gs-ease-out);
     }
 
-    .gs-nav a:hover::after {
+    .gs-nav a:hover::after,
+    .gs-nav a.is-active::after {
       width: 100%;
     }
 
@@ -1113,15 +1114,15 @@
     <!-- ==================== HEADER ==================== -->
     <header class="gs-header" id="gsHeader">
       <div class="gs-container gs-header__inner">
-        <a href="#top" class="gs-logo" aria-label="GS Garcia Custom Build">
+        <a href="index.html" class="gs-logo" aria-label="GS Garcia Custom Build">
           <img src="https://gscustombuild.com/wp-content/uploads/2024/02/logo-site-1.png" alt="GS Garcia Custom Build">
         </a>
 
         <nav class="gs-nav" aria-label="Primary Navigation">
-          <a href="#services">Services</a>
-          <a href="#projects">Projects</a>
-          <a href="#about">About Us</a>
-          <a href="#process">Process</a>
+          <a href="services.html">Services</a>
+          <a href="projects.html">Projects</a>
+          <a href="about.html">About Us</a>
+          <a href="process.html">Process</a>
         </nav>
 
         <div class="gs-header__actions">
@@ -1526,10 +1527,10 @@
           <div>
             <h4>Services</h4>
             <div class="gs-footer__links">
-              <a href="#services">Kitchen Remodeling</a>
-              <a href="#services">Home Remodeling</a>
-              <a href="#services">House Construction</a>
-              <a href="#services">Decks &amp; Painting</a>
+              <a href="services.html#kitchen">Kitchen Remodeling</a>
+              <a href="services.html#remodeling">Home Remodeling</a>
+              <a href="services.html#construction">House Construction</a>
+              <a href="services.html#decks">Decks &amp; Painting</a>
             </div>
           </div>
 
